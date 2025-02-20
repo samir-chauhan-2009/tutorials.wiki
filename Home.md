@@ -1,2 +1,2 @@
 # Java Language
-* [Java tutorials](java-tutorials)
+* [Java tutorials](Java-tutorials)
